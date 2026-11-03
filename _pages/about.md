@@ -38,7 +38,7 @@ My research areas mainly focus on:
 
 # 🔥 News
 - *2026.10* Selected for **"2026 CAST Young Science and Technology Talent Cultivation Program (Doctoral Track)"**.
-- *2026.10* One paper on cross-device EEG-based emotion recognition was accepted by Pattern Recognition ('CCF-B', SCI Q1).
+- *2026.10* One paper on cross-device EEG-based emotion recognition was accepted by Pattern Recognition (`CCF-B`, SCI Q1).
 - *2026.10* Won the first prize of the "Huawei Cup" 8th China Graduate Student Artificial Intelligence Innovation Competition, rank:3.
 - *2026.09* One **co-first author** paper on brain decoding was accepted by NeurIPS 2026 (`CCF-A`) as `Spotlight` (~3.6% of accepted papers).
 - *2026.08* One paper on EEG-audio was accepted by CogSci (Top conference on cognitive neural science).
