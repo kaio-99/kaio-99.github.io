@@ -38,8 +38,10 @@ My research areas mainly focus on:
 
 # 🔥 News
 - *2026.10* Selected for **"2026 CAST Young Science and Technology Talent Cultivation Program (Doctoral Track)"**.
+- *2026.10* One paper on cross-device EEG-based emotion recognition was accepted by Pattern Recognition ('CCF-B', SCI Q1).
 - *2026.10* Won the first prize of the "Huawei Cup" 8th China Graduate Student Artificial Intelligence Innovation Competition, rank:3.
 - *2026.09* One **co-first author** paper on brain decoding was accepted by NeurIPS 2026 (`CCF-A`) as `Spotlight` (~3.6% of accepted papers).
+- *2026.08* One paper on EEG-audio was accepted by CogSci (Top conference on cognitive neural science).
 - *2026.07* One **co-first author** paper on brain decoding was accepted by ACM-MM 2026 (`CCF-A`).
 - *2026.05* One paper on brain decoding was accepted by ICML 2026 (`CCF-A`).
 - *2026.03* One paper on cross-subject emotion recognition was accepted by ICME 2026 (`CCF-B`).
@@ -141,6 +143,14 @@ Prior-Driven Dynamic Brain Networks for Multi-modal Emotion Recognition
 
 </div>
 </div>
+
+- **PR 2026** : [Disentangling spatio-temporal topological representations for cross-device EEG emotion recognition.](https://www.sciencedirect.com/science/article/abs/pii/S0031320326021424)
+
+$~~~~~~$ Kun Wang, Qi Zhu, Junyong Zhao, `Chuhang Zheng`, Daoqiang Zhang. 
+
+- **CogSci 2026** : [Neuro-Composer: Bridging Intention and Articulation via Dual-Stream Predictive Coding and Metacognitive Feedback.](https://escholarship.org/uc/item/3gv1w1kc)
+
+$~~~~~~$ Liying Zhang, Qi Zhu, Peiliang Gong, `Chuhang Zheng`, Kun Wang, Daoqiang Zhang. 
 
 - **ICML 2026** : [ViEEG: Hierarchical Neural Coding with Cross-Modal Progressive Enhancement for EEG-Based Visual Decoding.](https://arxiv.org/abs/2505.12408)
 
