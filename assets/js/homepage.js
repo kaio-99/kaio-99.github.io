@@ -99,6 +99,7 @@
       totals.onload = () => { counts.hidden = false; };
       totals.src = endpoint + '950&form=panel&el=1,2,3&c1=034786&c2=4577a0&rl=1';
     };
-    map.src = endpoint + 'map_w&pal=ocean&bg=none&kopf=0';
+    // City dots also cover places too small for the country outlines.
+    map.src = endpoint + 'map_w&pal=ocean&bg=none&kopf=0&orte=1';
   }
 })();
