@@ -189,7 +189,7 @@ body.theme-luka .sidebar {
   text-align: center;
   box-sizing: border-box;
   /* Compact the photo and spacing on shorter desktop windows. */
-  --sidebar-squeeze: clamp(0px, 784px - 100vh, 170px);
+  --sidebar-squeeze: clamp(0px, 824px - 100vh, 170px);
   padding: calc(52px - var(--sidebar-squeeze) * 0.2) 0 calc(24px - var(--sidebar-squeeze) * 0.08);
   z-index: 100;
 }
@@ -204,9 +204,9 @@ body.theme-luka .profile-card {
 }
 
 body.theme-luka .image.avatar {
-  margin: 0 auto calc(22px - var(--sidebar-squeeze) * 0.06);
-  width: calc(136px - var(--sidebar-squeeze) * 0.16);
-  height: calc(136px - var(--sidebar-squeeze) * 0.16);
+  margin: 0 auto calc(26px - var(--sidebar-squeeze) * 0.07);
+  width: calc(200px - var(--sidebar-squeeze) * 0.5);
+  height: calc(200px - var(--sidebar-squeeze) * 0.5);
   border-radius: 50%;
   display: block;
   overflow: hidden;
@@ -657,9 +657,8 @@ body.theme-luka .template-credit {
   }
 
   body.theme-luka .image.avatar {
-    width: 104px;
-    height: 104px;
-    margin-bottom: 18px;
+    width: 140px;
+    height: 140px;
   }
 
   body.theme-luka .content {

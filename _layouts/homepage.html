@@ -21,7 +21,7 @@
         ? theme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     })();
   </script>
-  <link rel="stylesheet" href="assets/css/theme-luka.css">
+  <link rel="stylesheet" href="assets/css/theme-luka.css?v=2">
   <link rel="stylesheet" href="assets/css/academicons.css">
   <link rel="stylesheet" href="assets/css/homepage.css">
   <script defer src="assets/js/homepage.js"></script>
@@ -40,7 +40,7 @@
   <div class="wrapper">
     <header class="sidebar">
       <div class="profile-card">
-        <span class="image avatar"><img src="{{ site.author.avatar }}" alt="{{ site.author.name }}" width="136" height="136"></span>
+        <span class="image avatar"><img src="{{ site.author.avatar }}" alt="{{ site.author.name }}" width="200" height="200"></span>
         <h1 class="site-name">{{ site.author.name }}</h1>
         {% if site.author.name_cn %}<p lang="zh" class="site-name-cn">{{ site.author.name_cn }}</p>{% endif %}
         <p class="site-tagline">
