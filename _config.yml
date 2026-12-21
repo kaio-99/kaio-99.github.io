@@ -22,13 +22,13 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Chuhang Zheng"
-  avatar           : "images/shot.jpg"
+  avatar           : "images/chuhang-zheng.jpg"
   bio              : "Tianjin University (Fuzhou)"
   location         : "Fuzhou, Fujian Province"
   employer         : #"Hefei General Machinery Research Institute"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=k_ztLGIAAAAJ&hl=zh-CN"
-  email            : "h.zheng@nuaa.edu.cn"
+  email            : "chzheng@tju.edu.cn"
   researchgate     : 
   uri              : 
   bitbucket        :

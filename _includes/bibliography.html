@@ -1,0 +1,22 @@
+{% capture author %}<strong>{{ site.author.name | escape }}</strong>{% endcapture %}
+<ol class="bibliography">
+  {% for pub in include.papers %}
+  <li{% if pub.figure %} class="illustrated"{% endif %}>
+    {% if pub.figure %}
+    <a class="paper-figure" href="images/{{ pub.figure }}" target="_blank" rel="noopener" aria-label="Enlarge figure for {{ pub.title | escape }}">
+      <img src="images/{{ pub.figure }}" alt="Diagram for {{ pub.title | escape }}" decoding="async">
+    </a>
+    {% endif %}
+    <div class="pub-content">
+      <div class="title">{{ pub.title | escape }}</div>
+      <div class="author">{{ pub.authors | escape | replace: site.author.name, author }}{% if pub.cofirst %} <span class="cofirst">(Co-first Author)</span>{% endif %}</div>
+      <div class="links">
+        <span class="venue-badge">{{ pub.venue | escape }}</span>
+        {% if pub.paper %}<a href="{{ pub.paper | escape }}" target="_blank" rel="noopener"><i aria-hidden="true" class="icon">&#xf15c;</i>Paper</a>{% endif %}
+        {% if pub.code %}<a href="{{ pub.code | escape }}" target="_blank" rel="noopener"><i aria-hidden="true" class="icon">&#xf121;</i>Code</a>{% endif %}
+        {% if pub.details %}<span class="details">{{ pub.details | escape }}</span>{% endif %}
+      </div>
+    </div>
+  </li>
+  {% endfor %}
+</ol>

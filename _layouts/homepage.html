@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title | escape }} - Homepage</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <meta name="google-site-verification" content="{{ site.google_site_verification }}">
+  <link rel="canonical" href="https://{{ site.repository | split: '/' | last }}/">
+  <meta property="og:title" content="{{ site.title | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="{{ site.description | escape }}">
+  <meta property="og:image" content="https://{{ site.repository | split: '/' | last }}/{{ site.author.avatar }}">
+  <link rel="icon" href="images/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <script>
+    (() => {
+      let theme;
+      try { theme = localStorage.getItem('theme'); } catch {}
+      document.documentElement.dataset.theme = theme === 'dark' || theme === 'light'
+        ? theme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/theme-luka.css">
+  <link rel="stylesheet" href="assets/css/academicons.css">
+  <link rel="stylesheet" href="assets/css/homepage.css">
+  <script defer src="assets/js/homepage.js"></script>
+</head>
+<body class="theme-luka" id="top">
+  <nav class="top-nav" aria-label="Home and appearance">
+    <div class="nav-container">
+      <div class="nav-left"><a href="#top">Home</a></div>
+      <div class="nav-right">
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
+          <i class="icon theme-icon" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="wrapper">
+    <header class="sidebar">
+      <div class="profile-card">
+        <span class="image avatar"><img src="{{ site.author.avatar }}" alt="{{ site.author.name }}" width="136" height="136"></span>
+        <h1 class="site-name">{{ site.author.name }}</h1>
+        {% if site.author.name_cn %}<p lang="zh" class="site-name-cn">{{ site.author.name_cn }}</p>{% endif %}
+        <p class="site-tagline">
+          <span>PhD Student, {{ site.author.bio }}</span>
+          <span>{{ site.author.location }}</span>
+        </p>
+        <div class="social-icons">
+          <a href="mailto:{{ site.author.email }}" aria-label="Email" title="{{ site.author.email }}"><i aria-hidden="true" class="icon">&#xf0e0;</i></a>
+          <a href="{{ site.author.googlescholar | escape }}" title="Google Scholar" aria-label="Google Scholar"><i aria-hidden="true" class="ai ai-google-scholar"></i></a>
+          <a href="https://github.com/{{ site.author.github }}" title="GitHub" aria-label="GitHub"><i aria-hidden="true" class="icon github">&#xf09b;</i></a>
+          <a href="{{ site.author.orcid }}" title="ORCID" aria-label="ORCID"><i aria-hidden="true" class="ai ai-orcid"></i></a>
+        </div>
+      </div>
+      <nav class="side-nav" aria-label="Sections">
+        {% for item in site.data.navigation.main %}
+        <a href="{{ item.url }}">{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="section" id="about-me">
+        <h2 class="section-title">About Me</h2>
+        <div class="section-body">{{ content }}</div>
+      </section>
+
+      <section class="section" id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="section-body exp-list">
+          {% for school in site.data.education %}
+          <div class="experience-item">
+            <img class="institution-logo" src="images/{{ school.logo }}" alt="" width="48" height="48">
+            <div class="experience-content">
+              <p class="exp-title"><a href="{{ school.url }}">{{ school.school }}</a></p>
+              <p class="exp-detail">{{ school.degree }}</p>
+              <p class="exp-period">{{ school.period }}</p>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </section>
+
+      <section class="section" id="news">
+        <h2 class="section-title">News</h2>
+        <div class="section-body">
+          <ul class="updates" id="updates">
+            {% for entry in site.data.news %}
+            <li><time datetime="{{ entry.month | replace: '.', '-' }}">{{ entry.month }}</time>
+              <div>{{ entry.text | markdownify }}</div></li>
+            {% endfor %}
+          </ul>
+          {% if site.data.news.size > 4 %}
+          <button class="exp-toggle" aria-controls="updates" aria-expanded="false" data-limit="4">
+            <span>Show more</span><i class="icon" aria-hidden="true">&#xf078;</i>
+          </button>
+          {% endif %}
+        </div>
+      </section>
+
+      <section class="section" id="publications">
+        <h2 class="section-title">Publications</h2>
+        <div class="section-body publications">
+          {% assign selected = site.data.publications | where_exp: 'paper', 'paper.topic' | group_by: 'topic' %}
+          {% for category in selected %}
+          <h3>{{ category.name | escape }}</h3>
+          {% include bibliography.html papers=category.items %}
+          {% endfor %}
+          {% assign more = site.data.publications | where_exp: 'paper', 'paper.topic == nil' %}
+          {% if more.size > 0 %}
+          <h3>Other Publications</h3>
+          {% include bibliography.html papers=more %}
+          {% endif %}
+        </div>
+      </section>
+
+      <section class="section" id="awards">
+        <h2 class="section-title">Awards</h2>
+        <div class="section-body awards-grid">
+          {% for honor in site.data.honors %}
+          <div class="award-item">
+            <span class="award-icon" aria-hidden="true">🏅</span>
+            <div class="award-text"><strong>{{ honor.en | escape }}</strong>
+              <div lang="zh">{{ honor.zh | escape }}</div>
+            </div>
+            <time datetime="{{ honor.month | replace: '.', '-' }}">{{ honor.month }}</time>
+          </div>
+          {% endfor %}
+        </div>
+      </section>
+
+      <section class="section" id="service">
+        <h2 class="section-title">Academic Service</h2>
+        <div class="section-body">
+          {% for activity in site.data.service %}
+          <h3>{{ activity.category }}</h3>
+          <ul class="service-list">
+            {% for venue in activity.venues %}<li>{{ venue | escape }}</li>{% endfor %}
+          </ul>
+          {% endfor %}
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>© {{ site.time | date: '%Y' }} {{ site.author.name }}. All rights reserved.<br>
+        <span class="template-credit"><a href="https://github.com/wzsyyh/luka-homepage-template">Luka Homepage Template</a></span>
+      </p>
+    </footer>
+  </div>
+  <dialog id="figure-viewer" aria-labelledby="figure-caption">
+    <div class="viewer-toolbar">
+      <a target="_blank" rel="noopener">Open full size ↗</a>
+      <form method="dialog"><button type="submit" aria-label="Close figure" autofocus>×</button></form>
+    </div>
+    <img alt="">
+    <p id="figure-caption"></p>
+  </dialog>
+</body>
+</html>
