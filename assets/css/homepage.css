@@ -8,6 +8,28 @@
 [data-theme=dark] .theme-icon::before { content: "\f185"; }
 body.theme-luka .content { min-width: 0; overflow-wrap: anywhere; }
 .avatar img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#visitors { scroll-margin-top: 96px; }
+.visitor-stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 24px;
+}
+.visitor-map { width: min(100%, 470px); min-width: 0; height: auto; }
+.visitor-counts { text-align: center; flex: none; }
+.visitor-counts h3 { margin: 0 0 10px; font-size: 15px; font-weight: 600; }
+.visitor-counts img { display: block; width: 150px; max-width: 100%; }
+[data-theme=dark] .visitor-counts img { filter: invert(1) hue-rotate(180deg); }
+[data-theme=dark] .visitor-map { filter: brightness(.88); }
+.visitor-privacy { margin: 18px auto 0; font-size: 12px; color: var(--luka-secondary); }
+.visitor-privacy summary { text-align: center; cursor: pointer; }
+.visitor-privacy p { margin: 10px auto 0; max-width: 600px; }
+@media (max-width: 680px) {
+  .visitor-stats { flex-direction: column; gap: 14px; }
+  .visitor-counts:not([hidden]) { display: flex; align-items: center; gap: 18px; }
+  .visitor-counts h3 { margin: 0; }
+  .visitor-counts img { width: 134px; }
+}
 /* The portrait sits left of center in the conference photo. */
 .avatar img[src$="chuhang-zheng.jpg"] {
   object-position: left top;

@@ -83,4 +83,22 @@
   window.addEventListener('scroll', updateNav, {passive: true});
   window.addEventListener('resize', updateNav);
   updateNav();
+
+  // Load once per production page view, even if the visitor never scrolls down.
+  const visitors = document.getElementById('visitors');
+  if (visitors && location.hostname === 'kaio-99.github.io') {
+    const endpoint = 'https://www.stats4u.net/?action=pic&s4uid=8060512648&plang=en&s4ustyleid=';
+    const map = visitors.querySelector('.visitor-map');
+    const counts = visitors.querySelector('.visitor-counts');
+    const totals = counts.querySelector('img');
+    map.onload = () => {
+      visitors.hidden = false;
+      if (location.hash === '#visitors') visitors.scrollIntoView();
+      updateNav();
+      // Stats4U's read-only refresh flag prevents the totals from recording another hit.
+      totals.onload = () => { counts.hidden = false; };
+      totals.src = endpoint + '950&form=panel&el=1,2,3&c1=034786&c2=4577a0&rl=1';
+    };
+    map.src = endpoint + 'map_w&pal=ocean&bg=none&kopf=0';
+  }
 })();

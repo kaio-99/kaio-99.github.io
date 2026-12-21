@@ -23,8 +23,8 @@
   </script>
   <link rel="stylesheet" href="assets/css/theme-luka.css?v=2">
   <link rel="stylesheet" href="assets/css/academicons.css">
-  <link rel="stylesheet" href="assets/css/homepage.css">
-  <script defer src="assets/js/homepage.js"></script>
+  <link rel="stylesheet" href="assets/css/homepage.css?v=3">
+  <script defer src="assets/js/homepage.js?v=3"></script>
 </head>
 <body class="theme-luka" id="top">
   <nav class="top-nav" aria-label="Home and appearance">
@@ -141,6 +141,25 @@
           </ul>
           {% endfor %}
         </div>
+      </section>
+
+      <section id="visitors" aria-labelledby="visitors-title" hidden>
+        <h2 class="section-title" id="visitors-title">Visitor Map</h2>
+        <div class="visitor-stats">
+          <img class="visitor-map" width="300" height="155" referrerpolicy="no-referrer"
+               alt="World map of page views by country and region">
+          <div class="visitor-counts" hidden>
+            <h3>Page views</h3>
+            <img referrerpolicy="no-referrer" alt="Page views today, yesterday and in total">
+          </div>
+        </div>
+        <details class="visitor-privacy">
+          <summary>Visitor statistics by Stats4U · Privacy</summary>
+          <p>Stats4U uses your IP address and browser information to count visits and estimate
+            your location without cookies. Its server logs may retain IP addresses for up to
+            14 days. Only aggregate counts appear here.
+            <a href="https://www.stats4u.net/privacy" rel="noreferrer">Stats4U privacy policy</a></p>
+        </details>
       </section>
     </main>
     <footer class="site-footer">
