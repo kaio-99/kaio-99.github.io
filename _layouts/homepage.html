@@ -44,8 +44,8 @@
         <h1 class="site-name">{{ site.author.name }}</h1>
         {% if site.author.name_cn %}<p lang="zh" class="site-name-cn">{{ site.author.name_cn }}</p>{% endif %}
         <p class="site-tagline">
-          <span>{{ site.author.bio }}</span>
-          <span>{{ site.data.education.first.school | escape }}</span>
+          <span>{{ site.author.bio }}, {{ site.data.education.first.school | escape }}</span>
+          <span>{{ site.author.location }}</span>
         </p>
         <div class="social-icons">
           <a href="mailto:{{ site.author.email }}" aria-label="Email" title="{{ site.author.email }}"><i aria-hidden="true" class="icon">&#xf0e0;</i></a>
@@ -75,7 +75,7 @@
             <img class="institution-logo" src="images/{{ school.logo }}" alt="" width="48" height="48">
             <div class="experience-content">
               <p class="exp-title"><a href="{{ school.url }}">{{ school.school }}</a></p>
-              <p class="exp-detail">{{ school.degree }}</p>
+              <p class="exp-detail">{{ school.degree }}{% if school.institute %}, {{ school.institute | escape }}{% endif %}</p>
               <p class="exp-period">{{ school.period }}</p>
             </div>
           </div>

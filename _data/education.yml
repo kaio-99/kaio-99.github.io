@@ -1,8 +1,10 @@
-- school: The International Joint Institute of Tianjin University, Fuzhou
+- school: Tianjin University
+  url: https://www.tju.edu.cn/
+  institute: The International Joint Institute of Tianjin University, Fuzhou
+  institute_url: https://fz.tju.edu.cn/
   degree: Doctoral student
   period: Sep 2025 – Present
   logo: tju.png
-  url: https://fz.tju.edu.cn/
 
 - school: Nanjing University of Aeronautics and Astronautics
   degree: Master’s degree, College of Artificial Intelligence · Admitted by recommendation

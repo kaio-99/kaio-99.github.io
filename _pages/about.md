@@ -6,7 +6,9 @@ redirect_from:
   - /about.html
 ---
 
-I’m a PhD student at [{{ site.data.education.first.school }}]({{ site.data.education.first.url }}), advised by [Prof. **Jingyu Yang**](https://seea.tju.edu.cn/info/1015/1608.htm). My research focuses on light-field microscopy, multimodal affective computing, and brain decoding.
+{% assign phd = site.data.education.first %}
+I’m a PhD student at [{{ phd.institute }}]({{ phd.institute_url }}),<br>
+[{{ phd.school }}]({{ phd.url }}), advised by [Prof. **Jingyu Yang**](https://seea.tju.edu.cn/info/1015/1608.htm). My research focuses on light-field microscopy, multimodal affective computing, and brain decoding.
 
 I received my master’s degree from the [College of Artificial Intelligence](http://ai.nuaa.edu.cn/) at [Nanjing University of Aeronautics and Astronautics](https://www.nuaa.edu.cn/), where I worked with [Prof. **Qi Zhu**](https://faculty.nuaa.edu.cn/zhuqi/zh_CN/index.htm).
 
