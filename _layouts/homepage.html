@@ -23,7 +23,7 @@
   </script>
   <link rel="stylesheet" href="assets/css/theme-luka.css?v=2">
   <link rel="stylesheet" href="assets/css/academicons.css">
-  <link rel="stylesheet" href="assets/css/homepage.css?v=3">
+  <link rel="stylesheet" href="assets/css/homepage.css?v=4">
   <script defer src="assets/js/homepage.js?v=4"></script>
 </head>
 <body class="theme-luka" id="top">
@@ -44,8 +44,8 @@
         <h1 class="site-name">{{ site.author.name }}</h1>
         {% if site.author.name_cn %}<p lang="zh" class="site-name-cn">{{ site.author.name_cn }}</p>{% endif %}
         <p class="site-tagline">
-          <span>PhD Student, {{ site.author.bio }}</span>
-          <span>{{ site.author.location }}</span>
+          <span>{{ site.author.bio }}</span>
+          <span>{{ site.data.education.first.school | escape }}</span>
         </p>
         <div class="social-icons">
           <a href="mailto:{{ site.author.email }}" aria-label="Email" title="{{ site.author.email }}"><i aria-hidden="true" class="icon">&#xf0e0;</i></a>
