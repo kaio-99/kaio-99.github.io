@@ -1,5 +1,5 @@
 - category: "Journal Review"
-  venues: ["IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)", "IEEE Transactions on Systems, Man and Cybernetics: Systems (TSMC)", "Information Processing and Management (IPM)", "Information Fusion (INFFUS)", "Biomedical Signal Processing and Control (BSPC)", "Scientific Report", "Multimedia Systems", "Computational Intelligence"]
+  venues: ["IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)", "IEEE Transactions on Systems, Man and Cybernetics: Systems (TSMC)", "Information Processing and Management (IPM)", "Information Fusion (INFFUS)", "Pattern Recognition (PR)", "Biomedical Signal Processing and Control (BSPC)", "Scientific Report", "Multimedia Systems", "Computational Intelligence"]
 
 - category: "Conference Review"
   venues: ["CVPR 2025, 2026, 2027", "ACM MM 2025, 2026, 2027", "NIPS 2026", "ICML 2026", "AAAI 2026"]
